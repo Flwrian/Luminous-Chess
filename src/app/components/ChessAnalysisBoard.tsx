@@ -1320,7 +1320,7 @@ const ChessAnalysisBoard: React.FC = () => {
             </div>
             <div>
               <h1 className="text-2xl font-bold bg-gradient-to-r from-white via-emerald-200 to-blue-200 bg-clip-text text-transparent">
-                Chess Analyzer
+                Luminous Chess
               </h1>
               {/* Informations de la partie si disponibles */}
               {(pgnMetadata.White || pgnMetadata.Black) && (
